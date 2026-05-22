@@ -1,0 +1,6 @@
+{
+  "name": "MARCUS AI Assistant",
+  "description": "Continuous context-aware AI productivity monitor and distraction intervention assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
